@@ -1,0 +1,1 @@
+The class takes a list of strings and returns the values that represent positive integers. It rejects zero, negative numbers and invalid inputs. The message method shows how many inputs were accepted or rejected and lists the results.
